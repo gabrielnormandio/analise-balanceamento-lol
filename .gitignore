@@ -1,0 +1,12 @@
+# Ignora a pasta inteira de dados brutos e o banco SQLite pesado
+data/
+
+# Garante que nenhum arquivo CSV solto ou banco de dados grande suba por engano
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignora arquivos temporários do Python e do VS Code
+__pycache__/
+*.pyc
+.vscode/
